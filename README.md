@@ -1,4 +1,4 @@
-# 🚀 Enterprise Data Warehouse with Snowflake - Data Engineering Portfolio
+# 🚀 Enterprise Data Warehouse with Snowflake 
 
 **Built by Basanth Varaganti** | *Data Engineer & Cloud Architect*
 
